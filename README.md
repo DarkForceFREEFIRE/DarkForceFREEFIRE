@@ -53,8 +53,8 @@
     <img src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&label=GitHub+Followers&suffix=%20&query=%24.data.totalSubs&url=https%3A%2F%2Fapi.spencerwoo.com%2Fsubstats%2F%3Fsource%3Dgithub%26queryKey%3DDarkForceFREEFIRE&labelColor=143628&color=1F4E3D&logo=github&logoColor=FFD166&longCache=true" alt="GitHub"/>
   </a>
   <a href="https://www.youtube.com/@WalkerRegeditsFF">
-    <img src="https://img.shields.io/youtube/channel/subscribers/UC0NFkbrL8PgchN6zmX96zlw?style=for-the-badge&logo=youtube&logoColor=FFD166&label=Subscribers&labelColor=9E1B32&color=7A1628" alt="YouTube"/>
-  </a>
+  <img src="https://img.shields.io/endpoint?url=https://ytdl.sadeskithma7.workers.dev/badge/subscribers/UC0NFkbrL8PgchN6zmX96zlw&style=for-the-badge&logo=youtube&logoColor=FFD166&label=Subscribers&labelColor=9E1B32&color=7A1628" alt="YouTube"/>
+</a>
 </p>
 
 <img src="./christmas-lights.svg" width="100%" alt="Christmas Lights Divider"/>
