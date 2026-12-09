@@ -22,12 +22,12 @@
 
 ### 🎄 About ME
 
-* ❄️ I am a **17-year-old Sri Lankan** school student.
-* 📐 Studying in the **Science Stream** (focused on **Physics** and **Mathematics**).
-* 🎧 Big fan of Electronic Dance Music (**EDM**) and media localization.
-* 💻 Learning Language: `Python`, `C`, `C++`, `HTML`, `CSS`, `JavaScript`.
-* 🧩 Learning Framework: `PyQt`, `WinUI3`, `MUI3`.
-* 🛠️ Platforms that I use: `VS Code`, `Qt Designer`, `Supabase`, `Lovable`.
+*  I am a **17-year-old Sri Lankan** school student.
+*  Studying in the **Science Stream** (focused on **Physics** and **Mathematics**).
+*  Big fan of Electronic Dance Music (**EDM**) and media localization.
+*  Learning Language: `Python`, `C`, `C++`, `HTML`, `CSS`, `JavaScript`.
+*  Learning Framework: `PyQt`, `WinUI3`, `MUI3`.
+*  Platforms that I use: `VS Code`, `Qt Designer`, `Supabase`, `Lovable`.
 
 <img src="./christmas-lights.svg" width="100%" alt="Christmas Lights Divider"/>
 
