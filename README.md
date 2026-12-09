@@ -35,12 +35,10 @@
 
 <p align="center">
   <a href="https://gitroll.io/profile/u2nEMFQU1gEZqtIGOrwDdIAaDFzX2" target="_blank">
-    <img src="https://gitroll.io/api/badges/profiles/v1/u2nEMFQU1gEZqtIGOrwDdIAaDFzX2?theme=light" alt="GitRoll Profile Badge" width="400" height="auto" valign="top"/>
+    <img src="https://gitroll.io/api/badges/profiles/v1/u2nEMFQU1gEZqtIGOrwDdIAaDFzX2?theme=darkEmerald" alt="GitRoll Profile Badge" height="175" />
   </a>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=DarkForceFREEFIRE&show_icons=true&count_private=true&bg_color=0a191e&title_color=ffd166&icon_color=ff4d6d&text_color=e6f4f1&border_color=1e5645&border_radius=12" alt="Sades' GitHub Stats"/>
+  &nbsp;
+  <img src="https://github-readme-stats.shion.dev/api?username=DarkForceFREEFIRE&show_icons=true&count_private=true&bg_color=0a191e&title_color=ffd166&icon_color=ff4d6d&text_color=e6f4f1&border_color=1e5645&border_radius=12" alt="Sades' GitHub Stats" height="175" />
 </p>
 
 <img src="./christmas-lights.svg" width="100%" alt="Christmas Lights Divider"/>
